@@ -53,4 +53,4 @@ GEMINI_API_KEY=""
 Replace the values with your actual configuration.
 ## Documentation Update
 
-- Improved project documentation.
+- Improved project documentation
